@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SwiftCart - Best Collection For You</title>
+    <title>SwiftCart - All Products</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <script>
@@ -38,8 +38,8 @@
 
             <!-- Menu items -->
             <div class="hidden md:flex items-center space-x-8 text-sm font-medium">
-                <a class='text-primary transition' href='/'>Home</a>
-                <a class='hover:text-primary transition' href='/products'>Products</a>
+                <a class='hover:text-primary transition' href='/'>Home</a>
+                <a class='text-primary transition' href='/products'>Products</a>
                 <a href="#" class="hover:text-primary transition">About</a>
                 <a href="#" class="hover:text-primary transition">Contact</a>
             </div>
@@ -52,81 +52,31 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section id="hero" class="relative h-[500px] md:h-[600px] flex items-center overflow-hidden">
-        <!-- Background Image -->
-        <div class="absolute inset-0 z-0">
-            <img src="Assets/banner-image.png" alt="Hero Banner" class="w-full h-full object-cover brightness-75">
-            <div class="absolute inset-0 bg-gradient-to-r from-black/60 to-transparent"></div>
-        </div>
-
-        <div class="container mx-auto px-4 md:px-8 relative z-10 text-white">
-            <div class="max-w-xl">
-                <h1 class="text-4xl md:text-6xl font-bold mb-4 opacity-0 translate-y-4 animate-fade-in-up">
-                    Best Collection <br> For You
-                </h1>
-                <p class="text-lg md:text-xl mb-8 text-gray-200 opacity-0 translate-y-4 animate-fade-in-up delay-150">
-                    Discover premium products curated just for your lifestyle. Quality meets elegance in every piece.
-                </p>
-                <div class="opacity-0 translate-y-4 animate-fade-in-up delay-300">
-                    <a class='inline-block bg-primary hover:bg-indigo-700 text-white font-semibold px-8 py-3 rounded-lg transition transform hover:scale-105' href='/products'>
-                        Shop Now
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Features Section -->
-    <section class="py-16 md:py-24 bg-white">
-        <div class="container mx-auto px-4 md:px-8 text-center">
-            <h2 class="text-3xl font-bold mb-12">Why Choose Us</h2>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-                <!-- Feature 1 -->
-                <div class="p-6 rounded-2xl bg-gray-50 hover:shadow-lg transition-shadow">
-                    <div class="w-14 h-14 bg-indigo-100 text-primary flex items-center justify-center rounded-xl mx-auto mb-4">
-                        <i class="fa-solid fa-truck-fast text-2xl"></i>
-                    </div>
-                    <h3 class="text-lg font-semibold mb-2">Fast Delivery</h3>
-                    <p class="text-gray-600 text-sm">Lightning fast delivery at your doorstep within 2-3 days.</p>
-                </div>
-                <!-- Feature 2 -->
-                <div class="p-6 rounded-2xl bg-gray-50 hover:shadow-lg transition-shadow">
-                    <div class="w-14 h-14 bg-green-100 text-secondary flex items-center justify-center rounded-xl mx-auto mb-4">
-                        <i class="fa-solid fa-headset text-2xl"></i>
-                    </div>
-                    <h3 class="text-lg font-semibold mb-2">24/7 Support</h3>
-                    <p class="text-gray-600 text-sm">Round the clock assistance for any of your queries.</p>
-                </div>
-                <!-- Feature 3 -->
-                <div class="p-6 rounded-2xl bg-gray-50 hover:shadow-lg transition-shadow">
-                    <div class="w-14 h-14 bg-amber-100 text-accent flex items-center justify-center rounded-xl mx-auto mb-4">
-                        <i class="fa-solid fa-shield-halved text-2xl"></i>
-                    </div>
-                    <h3 class="text-lg font-semibold mb-2">Secure Payment</h3>
-                    <p class="text-gray-600 text-sm">100% secure payment methods trusted by millions.</p>
-                </div>
-                <!-- Feature 4 -->
-                <div class="p-6 rounded-2xl bg-gray-50 hover:shadow-lg transition-shadow">
-                    <div class="w-14 h-14 bg-red-100 text-red-500 flex items-center justify-center rounded-xl mx-auto mb-4">
-                        <i class="fa-solid fa-arrows-rotate text-2xl"></i>
-                    </div>
-                    <h3 class="text-lg font-semibold mb-2">Easy Returns</h3>
-                    <p class="text-gray-600 text-sm">30-day return policy for a hassle-free shopping experience.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Trending Section -->
-    <section class="py-16 bg-gray-50">
+    <!-- Page Header -->
+    <div class="bg-dark text-white py-12 md:py-20">
         <div class="container mx-auto px-4 md:px-8">
-            <div class="flex items-center justify-between mb-8">
-                <h2 class="text-2xl font-bold">Trending Now</h2>
-                <a class='text-primary font-semibold hover:underline' href='/products'>View All <i class="fa-solid fa-arrow-right ml-1"></i></a>
+            <h1 class="text-4xl font-bold mb-4">Our Products</h1>
+            <p class="text-gray-400">Discover everything from fashion to electronics.</p>
+        </div>
+    </div>
+
+    <!-- Products Section -->
+    <section id="products-page" class="py-12 md:py-24 bg-gray-50">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-12">
+                <div>
+                    <h2 class="text-2xl font-bold mb-2">Browse Categories</h2>
+                </div>
+                <div id="category-btns" class="flex flex-wrap gap-2">
+                    <button class="category-btn px-6 py-2 rounded-full border border-gray-200 bg-white hover:border-primary hover:text-primary transition whitespace-nowrap active" data-category="all">All Products</button>
+                    <!-- Categories will be injected here -->
+                </div>
             </div>
-            <div id="trending-products" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Top 3 products will be injected here -->
+
+            <!-- Product Grid -->
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <!-- Skeleton Loader -->
+                <div class="skeleton-card bg-gray-200 animate-pulse h-[400px] rounded-2xl"></div>
                 <div class="skeleton-card bg-gray-200 animate-pulse h-[400px] rounded-2xl"></div>
                 <div class="skeleton-card bg-gray-200 animate-pulse h-[400px] rounded-2xl"></div>
                 <div class="skeleton-card bg-gray-200 animate-pulse h-[400px] rounded-2xl"></div>
@@ -209,7 +159,7 @@
         </div>
     </div>
 
-    <!-- Right Sidebar Cart (Bonus) -->
+    <!-- Right Sidebar Cart -->
     <div id="cart-sidebar" class="fixed inset-y-0 right-0 w-full max-w-sm bg-white z-[70] shadow-2xl transform translate-x-full transition-transform duration-300">
         <div class="h-full flex flex-col">
             <div class="p-6 border-b border-gray-100 flex items-center justify-between">
@@ -233,6 +183,6 @@
         </div>
     </div>
 
-    <script src="script.js"></script>
+    <script src="/script.js"></script>
 </body>
 </html>
